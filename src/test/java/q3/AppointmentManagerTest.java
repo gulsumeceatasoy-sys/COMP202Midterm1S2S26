@@ -22,7 +22,7 @@ class AppointmentManagerTest {
     @Test
     void testSMSNotification() {
         // Arrange
-        NotificationService smsService = new SMSService();
+        NotificationService smsService = new NotificationService();
         AppointmentManager manager = new AppointmentManager(smsService);
 
         // Act
@@ -40,7 +40,7 @@ class AppointmentManagerTest {
     @Test
     void testEmailNotification() {
         // Arrange
-        NotificationService emailService = new EmailService();
+        NotificationService emailService = new NotificationService();
         AppointmentManager manager = new AppointmentManager(emailService);
 
         // Act
@@ -58,8 +58,8 @@ class AppointmentManagerTest {
     @Test
     void testDIPImplementationWithMultipleServices() {
         // Arrange
-        NotificationService smsService = new SMSService();
-        NotificationService emailService = new EmailService();
+        NotificationService smsService = new NotificationService();
+        NotificationService emailService = new NotificationService();
 
         AppointmentManager smsManager = new AppointmentManager(smsService);
         AppointmentManager emailManager = new AppointmentManager(emailService);

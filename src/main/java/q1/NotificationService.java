@@ -4,7 +4,7 @@ public class NotificationService {
 
     private static NotificationService instance;
 
-    private NotificationService() {
+    public NotificationService() {
         // private constructor
     }
 
